@@ -13,9 +13,9 @@ function ChatSection() {
     <div className="chatsection">
         <div className="topsection">
             {!showresult?<div className="headings">
-                <span>Hello Harshal</span>
-                <span>I am Your Own Assistant</span>
-                <span>What can i help you</span>
+                <span>Welcome!  </span>
+                <span>Your personal AI assistant is here.  </span>
+                <span>What would you like to accomplish today?</span>
             </div>:<div className="result">
                 <div className="userbox">
                     <img src={user} alt="" width="50px" />

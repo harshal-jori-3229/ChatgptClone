@@ -1,10 +1,9 @@
-const api = "AIzaSyAxIKMNB6Ef1u5QU6i1-oruOf9BlSS83F0";
+const api = "AIzaSyC548K9n1tT-3LEdiH9G23_dq140Xf_q4E";
 
-<script type="module">
-  import { GoogleGenerativeAI } from 'https://cdn.jsdelivr.net/npm/@google/genai/dist/index.js';
-</script>
+
 
 import {
+  GoogleGenerativeAI,
   HarmCategory,
   HarmBlockThreshold,
 } from '@google/generative-ai';
